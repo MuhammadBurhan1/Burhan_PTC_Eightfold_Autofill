@@ -1,0 +1,23 @@
+
+{
+  "manifest_version": 3,
+  "name": "PTC Eightfold Autofill",
+  "version": "1.0",
+  "description": "Autofill PTC Eightfold job applications",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://ptc.eightfold.ai/*"
+  ],
+  "action": {
+    "default_title": "Autofill Application"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["data.json"],
+      "matches": ["https://ptc.eightfold.ai/*"]
+    }
+  ]
+}
